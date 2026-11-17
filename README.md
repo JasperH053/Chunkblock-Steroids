@@ -52,10 +52,10 @@ ChunkBlock started on "Paper 1.20.5" but is now getting updated to any other new
 - [ ] Add a special mechanic, just like the Skyblock cobblestone generator or Oneblock generator.
 - [ ] Add server-side custom resource-pack support. (ItemsAdder, Oraxen..)
 - [ ] Add Vue dashboard with support for statistics using Python and SQLite.
+- [ ] Admin panel / commands.
 - [ ] Add proper documentation, eventually a wiki.
 - [ ] Add a public developer API.
 - [ ] Learn how to get closer to production.
-- [ ] Do a play-through with my girlfriend :D.
 
 ## SMALLER TODO's :'(
 
