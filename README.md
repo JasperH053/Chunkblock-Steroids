@@ -1,4 +1,4 @@
-# ChunkBlock
+# ChunkBlock On Steroids
 
 ChunkBlock is a chunk-based land-claim plugin for Minecraft. It takes the progression of skyblock plugins like SuperiorSkyblock and ASkyBlock and moves it onto real land: instead of a floating island in the void, every team starts with a single chunk and grows its territory by levelling up.
 
